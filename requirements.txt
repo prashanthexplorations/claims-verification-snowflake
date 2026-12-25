@@ -1,0 +1,8 @@
+langchain>=1.0
+langchain-core>=1.0
+# Install the provider(s) you use. Both are listed so you can switch via COPILOT_MODEL.
+langchain-anthropic>=1.0
+langchain-google-genai>=3.0
+snowflake-connector-python>=3.12
+python-dotenv>=1.0
+pytest>=8.0

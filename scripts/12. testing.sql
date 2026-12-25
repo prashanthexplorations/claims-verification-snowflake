@@ -1,0 +1,7 @@
+USE WAREHOUSE CLAIMS_WH;
+USE DATABASE CLAIMS_AI;
+
+USE ROLE CLAIMS_AUDITOR;
+SELECT claim_id, region, holder_name, holder_email, holder_phone
+FROM CLAIMS_AI.CURATED.V_CLAIMS
+WHERE claim_id = 'C-10492';

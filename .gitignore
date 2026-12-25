@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+.deepeval/
+logs/
+*.log
+*.p8
+*.pem
+*.key
+*.pub
+.streamlit/secrets.toml
+How to Run
+
+How to Run
